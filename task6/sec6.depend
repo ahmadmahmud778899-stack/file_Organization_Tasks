@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1794131186 source:e:\sec6\main.cpp
+	<iostream>
+	<fstream>
+	<vector>
+
